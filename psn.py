@@ -14,7 +14,9 @@ G = "\033[92m"; R = "\033[91m"; B = "\033[94m"; Y = "\033[93m"; C = "\033[96m"; 
 
 def banner():
     os.system('clear' if os.name == 'posix' else 'cls')
-    print(f"{Y}--- TOOL BY AKSHAYTHESPY ---{RS}") # Headline
+    # Headline aur Telegram Link
+    print(f"{Y}--- TOOL BY AKSHAYTHESPY ---{RS}")
+    print(f"{B}🔗 Join Telegram for Updates: https://t.me/AkshayThespy{RS}") 
     print(f"{C}┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓")
     print(f"┃     🚀 PSN v3.3 - PRO AUTO SCANNER         ┃")
     print(f"┃      LOCATION + 1000 PORTS (DIRECT)        ┃")
